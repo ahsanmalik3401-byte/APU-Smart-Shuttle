@@ -1,0 +1,35 @@
+
+import streamlit as st
+
+st.set_page_config(
+    page_title="APU Smart Shuttle",
+    page_icon="🚌",
+    layout="wide"
+)
+
+st.title("🚌 APU Smart Shuttle System")
+
+st.write(
+    "AI-Based Smart Shuttle Queue Management "
+    "and Waiting Time Prediction System"
+)
+
+st.divider()
+
+st.header("Student Dashboard")
+
+name = st.text_input("Enter your name")
+
+route = st.selectbox(
+    "Select Shuttle Route",
+    ["APU to LRT Station", "LRT Station to APU"]
+)
+
+if st.button("Join Shuttle Queue"):
+    if name.strip():
+        st.success(f"Welcome {name}!")
+        st.info(f"Selected Route: {route}")
+    else:
+        st.warning("Please enter your name.")
+
+st.caption("APU Semester AI Project")
